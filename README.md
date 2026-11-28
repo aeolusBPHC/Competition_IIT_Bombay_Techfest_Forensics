@@ -19,6 +19,13 @@ images, video, removable-storage artifacts, and model-generated estimates.
 - **Readable reporting:** normalized JSON, HTML reports, optional PDF exports, available plots, media galleries, and output hashes.
 - **Trajectory forecasting:** saved-checkpoint inference using a GRU or physics baseline, with estimates kept separate from recorded evidence.
 
+<p align="center">
+  <img src="docs/images/flight-trajectory.png" alt="Recorded GPS flight trajectory from a public PX4 log, with start and end markers" width="740">
+</p>
+
+*Example reconstruction from a public PX4 flight log. The path shows recorded
+GPS observations. [Image sources and provenance](docs/images/README.md).*
+
 ## Architecture
 
 Platform adapters translate different log formats into a shared evidence model.
@@ -172,6 +179,13 @@ deletion, reordering, a fully rebuilt local hash chain, and forged evidence plus
 metadata hashes. Results are saved as HTML/JSON with SHA-256 sidecars. Existing
 output directories are not replaced.
 
+<p align="center">
+  <img src="docs/images/custody-tamper-results.svg" alt="Custody demonstration: two valid controls verified and all six tamper scenarios rejected against the original protected checkpoint" width="900">
+</p>
+
+*Results from disposable copies of the public example log. The demonstration
+checks evidence changes and custody-history edits against the original checkpoint.*
+
 **Trust boundary:** detection requires the original protected reference. A party
 able to replace both case and trusted checkpoint can forge a consistent history.
 Keep a separate controlled/offline reference or independently recorded checkpoint
@@ -306,6 +320,14 @@ constant-acceleration predictor; it does not train a new model on each input.
 Insufficient continuous history or an incompatible checkpoint fails the
 requested forecast stage.
 
+<p align="center">
+  <img src="docs/images/ml-forecast.png" alt="GRU forecast in local ENU coordinates: blue observed history and orange estimated future positions" width="900">
+</p>
+
+*Published example: blue is observed history; orange is the GRU forecast.
+The forecast represents model estimates, separate from recorded evidence.
+[Example predictions](reports/examples/pixhawk6c_mini/ekf_altitude/ml_predictions.json).*
+
 Add `--pdf` to `process` to export both HTML reports to PDF. For
 `trajectory-predict`, use `--report reports/ml/ml_report.html --pdf` to export
 the forecast appendix as `reports/ml/ml_report.pdf` with a checksum.
@@ -399,6 +421,13 @@ and field-level limitations. Encrypted DJI app flight records and arbitrary DJI
 flight CSVs are not registered flight-log formats.
 
 ## Reports and outputs
+
+<p align="center">
+  <img src="docs/images/report-preview.png" alt="First page of a generated forensic PDF showing case information, evidence SHA-256 and provenance" width="620">
+</p>
+
+*First page of an actual generated PDF, showing case identity, evidence integrity,
+and provenance. [Browse the published example reports](reports/examples/pixhawk6c_mini/README.md).*
 
 | Artifact | Purpose |
 | --- | --- |

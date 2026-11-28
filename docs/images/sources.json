@@ -1,0 +1,97 @@
+{
+  "source_log": {
+    "name": "ekf_altitude.ulg",
+    "sha256": "e1feb8e2da68ed9676d60a597528b4359c141c3f6b5cb5ca4f3ffd65b61019da",
+    "download_url": "https://review.px4.io/download?log=be8dbf81-68c4-48e0-b559-cbadcf979396",
+    "source_post": "https://discuss.px4.io/t/ekf2-altitude-offset/49379",
+    "repository_metadata": "../../reports/examples/pixhawk6c_mini/sources.json"
+  },
+  "assets": {
+    "report-preview.png": {
+      "kind": "First page of an actual generated forensic PDF; rendered with pdftoppm, no content changes.",
+      "generation": "process with media, saved-model forecasting and --pdf; clean-run verification on 28 November 2026.",
+      "sha256": "27f7cbc6e4cc6a49feb41349eb5d1bfaffbe5a04b1349a35a78f99e53a1451f4"
+    },
+    "flight-trajectory.png": {
+      "kind": "Unmodified recorded-GPS plot produced by the same clean run.",
+      "sha256": "bfaf6366fdadc7f316c0bf446db835e8f6d32aeb24918032b19e5be27b96590b"
+    },
+    "ml-forecast.png": {
+      "kind": "Unmodified published GRU forecast plot; estimates are not recorded evidence.",
+      "repository_source": "../../reports/examples/pixhawk6c_mini/ekf_altitude/ml_forecast.png",
+      "predictions": "../../reports/examples/pixhawk6c_mini/ekf_altitude/ml_predictions.json",
+      "sha256": "77f5a0ac7c7b7e63a38ba2b9be9f9d12840ef9936109910fb54b14cd67279b0c"
+    },
+    "custody-tamper-results.svg": {
+      "kind": "Vector summary of actual tamper-demonstration JSON; labels expanded for readability.",
+      "positive_controls_verified": 2,
+      "tampering_detected": 6,
+      "generated_utc": "2026-11-28T13:47:05.675637+00:00",
+      "source_report_sha256": "35f31802bcb11150f6c0d988871b35319662aae5ff33f1129fffdfcd9b847245",
+      "runtime_source_sha256": {
+        "acquisition/acquire.py": "9ead82ef2836f9d0e7ac683432c9178042e3be51cad668ff994fa689da619958",
+        "acquisition/custody.py": "23149cc337a86cb4ccce54cac112faf9372ea92d256116e390f84f86221f8229",
+        "cli/main.py": "c543562ed81a6d7e713a63e43cdca0fd584005a7758f9025e48b2e41a6dbe43c",
+        "cli/pipeline.py": "105fd07c54f97bdac8ccaae9f7b6fdd0c65553edfc155e04552ee1a54cf344c4",
+        "tools/demonstrate_custody_tampering.py": "783de583875f71051cf606f08acd49984b63c84a836df02d0ff4326e553771f7"
+      },
+      "results": [
+        {
+          "scenario": "unchanged acquisition",
+          "expected": "verified",
+          "observed": "verified",
+          "passed": true
+        },
+        {
+          "scenario": "authorized custody append",
+          "expected": "verified",
+          "observed": "verified",
+          "passed": true
+        },
+        {
+          "scenario": "evidence_byte_changed",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "EVIDENCE_CHANGED"
+        },
+        {
+          "scenario": "custody_entry_edited",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "EDITED_EVENT"
+        },
+        {
+          "scenario": "custody_entry_deleted",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "CHECKPOINT_MISMATCH"
+        },
+        {
+          "scenario": "custody_entries_reordered",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "INVALID_EVENT_ORDER"
+        },
+        {
+          "scenario": "custody_chain_rebuilt",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "CHECKPOINT_MISMATCH"
+        },
+        {
+          "scenario": "evidence_and_metadata_hashes_forged",
+          "expected": "rejected",
+          "observed": "rejected",
+          "passed": true,
+          "reason_code": "METADATA_CHANGED"
+        }
+      ],
+      "sha256": "a3d9d8cd77896c9bfe5d6ddd6e446a8fff4effd3bcb9611e8486f5db90bfcc22"
+    }
+  }
+}

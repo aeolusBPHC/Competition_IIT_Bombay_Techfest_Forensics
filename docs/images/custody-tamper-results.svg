@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title description">
+<title id="title">Custody tamper detection: six attacks rejected, two valid controls verified</title>
+<desc id="description">Results from disposable copies of a real public PX4 log, checked against the unchanged independently protected checkpoint.</desc>
+<rect width="1200" height="690" rx="18" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="56" font-size="30" font-weight="700" fill="#142b45">Custody integrity verification</text>
+<text x="40" y="90" font-size="17" fill="#475569">Real public PX4 log · disposable copies · unchanged trusted checkpoint</text>
+<rect x="900" y="28" width="260" height="66" rx="12" fill="#dcfce7"/>
+<text x="1030" y="55" text-anchor="middle" font-size="22" font-weight="700" fill="#166534">6 / 6 attacks rejected</text>
+<text x="1030" y="79" text-anchor="middle" font-size="14" fill="#166534">2 valid controls verified</text>
+<rect x="32" y="120" width="1136" height="42" rx="6" fill="#142b45"/>
+<text x="48" y="147" font-size="16" font-weight="700" fill="white">Scenario</text>
+<text x="545" y="147" font-size="16" font-weight="700" fill="white">Expected</text>
+<text x="690" y="147" font-size="16" font-weight="700" fill="white">Observed</text>
+<text x="850" y="147" font-size="16" font-weight="700" fill="white">Verification result</text>
+<rect x="32" y="168" width="1136" height="47" fill="#ffffff"/>
+<text x="48" y="197" font-size="17" fill="#142b45">Unchanged acquisition</text>
+<text x="545" y="197" font-size="16" fill="#475569">verified</text>
+<text x="690" y="197" font-size="16" fill="#166534">verified</text>
+<text x="850" y="197" font-size="14" fill="#334155">VALID CONTROL</text>
+<rect x="32" y="217" width="1136" height="47" fill="#eef2f7"/>
+<text x="48" y="246" font-size="17" fill="#142b45">Authorized custody append</text>
+<text x="545" y="246" font-size="16" fill="#475569">verified</text>
+<text x="690" y="246" font-size="16" fill="#166534">verified</text>
+<text x="850" y="246" font-size="14" fill="#334155">VALID CONTROL</text>
+<rect x="32" y="266" width="1136" height="47" fill="#ffffff"/>
+<text x="48" y="295" font-size="17" fill="#142b45">Evidence byte changed</text>
+<text x="545" y="295" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="295" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="295" font-size="14" fill="#334155">EVIDENCE_CHANGED</text>
+<rect x="32" y="315" width="1136" height="47" fill="#eef2f7"/>
+<text x="48" y="344" font-size="17" fill="#142b45">Custody entry edited</text>
+<text x="545" y="344" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="344" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="344" font-size="14" fill="#334155">EDITED_EVENT</text>
+<rect x="32" y="364" width="1136" height="47" fill="#ffffff"/>
+<text x="48" y="393" font-size="17" fill="#142b45">Custody entry deleted</text>
+<text x="545" y="393" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="393" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="393" font-size="14" fill="#334155">CHECKPOINT_MISMATCH</text>
+<rect x="32" y="413" width="1136" height="47" fill="#eef2f7"/>
+<text x="48" y="442" font-size="17" fill="#142b45">Custody entries reordered</text>
+<text x="545" y="442" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="442" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="442" font-size="14" fill="#334155">INVALID_EVENT_ORDER</text>
+<rect x="32" y="462" width="1136" height="47" fill="#ffffff"/>
+<text x="48" y="491" font-size="17" fill="#142b45">Entire custody chain rebuilt</text>
+<text x="545" y="491" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="491" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="491" font-size="14" fill="#334155">CHECKPOINT_MISMATCH</text>
+<rect x="32" y="511" width="1136" height="47" fill="#eef2f7"/>
+<text x="48" y="540" font-size="17" fill="#142b45">Evidence and metadata hashes forged</text>
+<text x="545" y="540" font-size="16" fill="#475569">rejected</text>
+<text x="690" y="540" font-size="16" fill="#166534">rejected</text>
+<text x="850" y="540" font-size="14" fill="#334155">METADATA_CHANGED</text>
+<text x="40" y="601" font-size="16" font-weight="700" fill="#142b45">Detection requires the original independently protected checkpoint.</text>
+<text x="40" y="627" font-size="14" fill="#475569">Replacing both the case and trusted reference is outside this guarantee. Operator identity is not authenticated.</text>
+<text x="40" y="658" font-size="12" fill="#475569">Input SHA-256: e1feb8e2da68ed9676d60a597528b4359c141c3f6b5cb5ca4f3ffd65b61019da</text>
+</g></svg>
