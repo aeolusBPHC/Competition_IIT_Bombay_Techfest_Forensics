@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "case_id": "PHYSICAL-F405-SESSION-03",
+  "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+  "event_count": 6,
+  "head_hash": "b964b94847eec36805ba95b667304671031dbc095583b41610b3c10c94fbc613",
+  "evidence_sha256": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+  "checkpoint_sha256": "764eff68dbf405d08fde11c29b4faa0600866c960d19c51f550b5d62a77210e2",
+  "checkpoint": "/home/srujan-mishrikotkar/Projects/drone_forensics_trusted_checkpoints/9289724526ed4c9fd1b9c0d6ee08db1f1dd28834f91b825a7e7269108b73e83d.json",
+  "custody_ledger": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/chain_of_custody.json",
+  "evidence_file": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/evidence/session_03.bbl"
+}

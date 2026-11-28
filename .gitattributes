@@ -9,3 +9,5 @@
 *.pt filter=lfs diff=lfs merge=lfs -text
 *.npz filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+repository/physical_logs/betaflight_f405/*.BBL filter=lfs diff=lfs merge=lfs -text
+reports/examples/betaflight_f405/session_derivatives/*.bbl filter=lfs diff=lfs merge=lfs -text

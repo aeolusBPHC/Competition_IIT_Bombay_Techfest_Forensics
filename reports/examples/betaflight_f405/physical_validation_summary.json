@@ -1,0 +1,36 @@
+{
+  "session_count": 45,
+  "total_main_frames": 560365,
+  "decoder_status_counts": {
+    "End marker present": 33,
+    "Review diagnostics": 9,
+    "Header only": 2,
+    "Truncated tail": 1
+  },
+  "selected_section": 3,
+  "selected_section_span_s": 86.479001,
+  "selected_section_voltage_v_min_max": [
+    20.2,
+    22.87
+  ],
+  "selected_section_current_a_min_max": [
+    0.0,
+    14.41
+  ],
+  "gps_frames": 0,
+  "trajectory_forecast": "Unavailable: no GPS or native position trajectory.",
+  "original_source_unchanged": true,
+  "physical_test_context": "User states this file was extracted after flying a drone with an F405 flight controller.",
+  "flight_date": "Not established: the internal calendar timestamp is unset; filename is not treated as proof.",
+  "extraction_method": "Not yet provided by the operator.",
+  "firmware_reference_urls": [
+    "https://github.com/betaflight/betaflight/blob/4.5.1/src/main/blackbox/blackbox.c",
+    "https://github.com/betaflight/betaflight/blob/4.5.1/src/main/sensors/voltage.h",
+    "https://github.com/betaflight/betaflight/blob/4.5.1/src/main/sensors/current.h"
+  ],
+  "source_code_sha256": {
+    "platform_parsers/betaflight/blackbox_parser.py": "670fc21be41751cea48cc31427bd965dd5c9108aa25a35909c78a8df19de5e86",
+    "platform_parsers/emuflight/blackbox_decoder.py": "71114b4ea07c9b698504d18ed9adc7afe714eb7922959dc9bc3e9d912108617c",
+    "tests/test_betaflight_legacy_headers.py": "34be788da424966cf5565cc24802a8261ae59ef427b6cd738dd08571b9aa8364"
+  }
+}

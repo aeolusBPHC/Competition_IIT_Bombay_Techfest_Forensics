@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "case_id": "PHYSICAL-F405-SESSION-03",
+  "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+  "acquired_log": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/evidence/session_03.bbl",
+  "log_sha256": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+  "log_integrity_reverified": true,
+  "artifacts": {
+    "normalized_report": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/session_03_report/normalized_report.json",
+    "html_report": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/session_03_report/forensic_report.html",
+    "custody_verification": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/session_03_report/custody_verification.json"
+  },
+  "sha256": {
+    "custody_verification.json": "65802cf9c461bfd5520fd423f6ac5520a5cb376fa631a389ac6263dc90a809e5",
+    "forensic_report.html": "03dc83e56838f14c5f2560261e284b6f93b30111f472ad0bcffc1831e48819ed",
+    "forensic_report_plots/battery_current_vs_time.png": "71006ab346bac9eec94ea3806a6231c2ae7fa6f1f3ba0e96dfb8cf847847384f",
+    "forensic_report_plots/battery_voltage_vs_time.png": "71c2cfc9b6935adf586d294d4945e53696e25623a7dffceed13767aa32a6d895",
+    "forensic_report_plots/event_timeline.png": "6744533bfba80901078ee1f14e688b56e78cf9acf91d603725e5a755a2384997",
+    "forensic_report_plots/state_timeline.png": "56c2e37e791a4686296130f0eaa2e9601efad5ade364602a7f6e55b4832b5a02",
+    "normalized_report.json": "3db63b8c8d9bd1df28d714017ec63d09eca246de758e03fe55ab5bb0da337777",
+    "normalized_report.json.sha256": "81049a2be2171d16be84256a99227318916f6dad1e245532d113294179708ec5"
+  },
+  "media_requested": false,
+  "forecast_requested": false,
+  "pdf_requested": false,
+  "custody": {
+    "status": "verified",
+    "case_id": "PHYSICAL-F405-SESSION-03",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "event_count": 6,
+    "head_hash": "b964b94847eec36805ba95b667304671031dbc095583b41610b3c10c94fbc613",
+    "evidence_sha256": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "checkpoint_sha256": "764eff68dbf405d08fde11c29b4faa0600866c960d19c51f550b5d62a77210e2",
+    "checkpoint": "/home/srujan-mishrikotkar/Projects/drone_forensics_trusted_checkpoints/9289724526ed4c9fd1b9c0d6ee08db1f1dd28834f91b825a7e7269108b73e83d.json",
+    "custody_ledger": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/chain_of_custody.json",
+    "evidence_file": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/evidence/session_03.bbl"
+  }
+}

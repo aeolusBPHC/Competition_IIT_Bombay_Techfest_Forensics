@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": 1,
+    "event": "EVIDENCE_ACQUIRED",
+    "timestamp_utc": "2026-11-28T19:17:15.522903+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "description": "Digital evidence acquired.",
+    "previous_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "event_hash": "004e293b79ea086375077e1b82375dacf429decdd7916454775f694655e0dff3"
+  },
+  {
+    "event_id": 2,
+    "event": "HASH_CALCULATED",
+    "timestamp_utc": "2026-11-28T19:17:15.522903+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "algorithm": "SHA-256",
+    "hash": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "previous_event_hash": "004e293b79ea086375077e1b82375dacf429decdd7916454775f694655e0dff3",
+    "event_hash": "c1039658d25719d1919a0aed6a42d614a84751a220abc09ce3c27bcaa5053a82"
+  },
+  {
+    "event_id": 3,
+    "event": "FORENSIC_COPY_CREATED",
+    "timestamp_utc": "2026-11-28T19:17:15.522903+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "copy": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/evidence/session_03.bbl",
+    "previous_event_hash": "c1039658d25719d1919a0aed6a42d614a84751a220abc09ce3c27bcaa5053a82",
+    "event_hash": "865d4eba9e0090230c6e55f8486f788ee9ba83486fadf0eb0363985263f9a596"
+  },
+  {
+    "event_id": 4,
+    "event": "INTEGRITY_VERIFIED",
+    "timestamp_utc": "2026-11-28T19:17:15.522903+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "original_hash": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "copy_hash": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "verified": true,
+    "previous_event_hash": "865d4eba9e0090230c6e55f8486f788ee9ba83486fadf0eb0363985263f9a596",
+    "event_hash": "4ae7ae5f36dd3f87e1c7948ef2a1d6154eb6fd1e4f6b276e4b7590d75d003fdb"
+  },
+  {
+    "event_id": 5,
+    "event": "ANALYSIS_COMPLETED",
+    "timestamp_utc": "2026-11-28T19:17:50.720239+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "description": "Normalized forensic analysis completed.",
+    "details": {
+      "report_sha256": "3db63b8c8d9bd1df28d714017ec63d09eca246de758e03fe55ab5bb0da337777"
+    },
+    "previous_event_hash": "4ae7ae5f36dd3f87e1c7948ef2a1d6154eb6fd1e4f6b276e4b7590d75d003fdb",
+    "event_hash": "b9828cfb41da4f6a56597f4b7f83378ebc8e2619bc76b786310314a4f6d6be78"
+  },
+  {
+    "event_id": 6,
+    "event": "REPORTS_GENERATED",
+    "timestamp_utc": "2026-11-28T19:18:01.672969+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "description": "Requested report files generated; workflow completion requires final integrity checks.",
+    "details": {
+      "html_sha256": "03dc83e56838f14c5f2560261e284b6f93b30111f472ad0bcffc1831e48819ed",
+      "pdf_requested": false
+    },
+    "previous_event_hash": "b9828cfb41da4f6a56597f4b7f83378ebc8e2619bc76b786310314a4f6d6be78",
+    "event_hash": "b964b94847eec36805ba95b667304671031dbc095583b41610b3c10c94fbc613"
+  }
+]

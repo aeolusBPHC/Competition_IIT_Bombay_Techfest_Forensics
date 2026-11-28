@@ -1,0 +1,16 @@
+{
+    "case_id": "PHYSICAL-BETAFLIGHT-F405-20261129",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "source": "/home/srujan-mishrikotkar/Projects/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL",
+    "acquired_file": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/repository/cases/PHYSICAL-BETAFLIGHT-F405-20261129/EVD-20261128-190942-6bd0d5c50728/evidence/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL",
+    "filename": "BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL",
+    "file_size_bytes": 16777216,
+    "hash_algorithm": "SHA-256",
+    "original_hash": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+    "forensic_copy_hash": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+    "integrity_verified": true,
+    "acquisition_timestamp_utc": "2026-11-28T19:09:42.612235+00:00",
+    "operator": "local-examination",
+    "custody_schema_version": 1,
+    "custody_checkpoint": "/home/srujan-mishrikotkar/Projects/drone_forensics_trusted_checkpoints/5f8a1e1337f0b021a64be1b6cf1e4b295efe51195269577388ea96ffdda7466d.json"
+}

@@ -1,5 +1,6 @@
 from dataclasses import dataclass
 from pathlib import Path
+import re
 
 from platform_parsers.common.base_parser import BaseForensicParser
 from platform_parsers.common.evidence_model import (
@@ -59,6 +60,7 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
             )
 
             firmware_type = None
+            firmware_revision = None
             data_version = None
 
             for line in text.splitlines():
@@ -71,6 +73,9 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
                     data_version = (
                         line.split(":", 1)[1].strip()
                     )
+
+                elif line.startswith("H Firmware revision:"):
+                    firmware_revision = line.split(":", 1)[1].strip()
 
             marker_detected = (
                 "H Product:Blackbox flight data recorder"
@@ -96,7 +101,8 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
             # platforms. Do not claim evidence belonging to another
             # platform.
             if firmware_type is not None:
-                if firmware_type.lower() != "betaflight":
+                legacy_betaflight = cls._legacy_betaflight_header(firmware_type, firmware_revision)
+                if firmware_type.lower() != "betaflight" and not legacy_betaflight:
                     return {
                         "supported": False,
                         "platform": cls.platform_name,
@@ -124,6 +130,8 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
                     "indicators": {
                         "marker_detected": True,
                         "firmware_type": firmware_type,
+                        "firmware_revision": firmware_revision,
+                        "attribution": "firmware_revision" if legacy_betaflight else "firmware_type",
                         "data_version": data_version,
                     },
                 }
@@ -154,6 +162,13 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
                 "confidence": "ERROR",
                 "reason": str(exc),
             }
+
+    @staticmethod
+    def _legacy_betaflight_header(firmware_type, firmware_revision):
+        """Require explicit Betaflight revision evidence for legacy Cleanflight labels."""
+        return (str(firmware_type).lower() == "cleanflight" and
+                re.match(r"^Betaflight\s+\d+\.\d+(?:\.\d+)?(?:\s|$)",
+                         firmware_revision or "", re.IGNORECASE) is not None)
 
     # ------------------------------------------------------------------
     # Raw/header handling
@@ -583,7 +598,8 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
             source_file=self.evidence_path.name,
             platform=self.platform_name,
             format="BLACKBOX",
-            firmware=firmware,
+            firmware=(self.platform_name if self._legacy_betaflight_header(firmware, firmware_version)
+                      else firmware),
             firmware_version=firmware_version,
             metadata={
                 "product": headers.get("Product"),
@@ -847,6 +863,14 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
         return offset, scale
 
     @staticmethod
+    def _has_verified_battery_units(headers):
+        # Verified against Betaflight 4.5.1 blackbox.c loadMainState(),
+        # sensors/voltage.h and sensors/current.h. These are meter values,
+        # not ADC samples; do not apply the older ADC conversion twice.
+        return re.match(r"^Betaflight\s+4\.5\.1(?:\s|$)",
+                        headers.get("Firmware revision", ""), re.IGNORECASE) is not None
+
+    @staticmethod
     def _convert_voltage(
         raw_value,
         headers,
@@ -854,6 +878,9 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
 
         if raw_value is None:
             return None
+
+        if BetaflightBlackboxParser._has_verified_battery_units(headers):
+            return raw_value / 100.0
 
         vbat_scale = (
             BetaflightBlackboxParser
@@ -923,6 +950,9 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
         if raw_value is None:
             return None
 
+        if BetaflightBlackboxParser._has_verified_battery_units(headers):
+            return raw_value / 100.0
+
         offset, scale = (
             BetaflightBlackboxParser
             ._parse_current_meter(
@@ -960,16 +990,14 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
     # ------------------------------------------------------------------
 
     def extract_battery(self):
-
-        raw = self._load_raw_header()
-
-        headers = self._parse_headers(raw)
+        headers_by_log = {log.index: log.headers for log in self._blackbox_logs()}
 
         records = []
 
         for frame in self._iter_main_frames():
 
             values = frame["values"]
+            headers = headers_by_log[frame["log_index"]]
             if not any(key in values for key in ("vbatLatest", "amperageLatest")):
                 continue
 
@@ -1018,6 +1046,7 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
                             "raw_offset"
                         ],
                         "blackbox_headers": {
+                            "firmware_revision": headers.get("Firmware revision"),
                             "vbatref": headers.get(
                                 "vbatref"
                             ),
@@ -1033,6 +1062,8 @@ class BetaflightBlackboxParser(BlackboxEvidenceMixin, BaseForensicParser):
                             "currentMeter": headers.get(
                                 "currentMeter"
                             ),
+                            "vbat_scale": headers.get("vbat_scale"),
+                            "currentSensor": headers.get("currentSensor"),
                         },
                     },
                 )

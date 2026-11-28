@@ -32,10 +32,19 @@ Platform adapters translate different log formats into a shared evidence model.
 Analysis and reporting use this common representation; media examination and
 checkpoint-based forecasting provide optional outputs.
 
+Acquisition creates a verified copy, metadata and a custody hash chain. A
+separately protected checkpoint records the evidence/metadata hashes and custody
+head/count. Recorded processing stages verify the existing history before
+appending an event and advancing that checkpoint. Final evidence, metadata and
+custody verification must pass before the completion manifest is written.
+
 ```mermaid
 flowchart TD
     Logs["PX4 · ArduPilot · MAVLink<br/>Betaflight · INAV · EmuFlight"]
-    Acquire["Evidence acquisition<br/>SHA-256 · verified copy · custody records"]
+    Acquire["Evidence acquisition<br/>Compare source/copy SHA-256 · seal custody"]
+    Case["Case records<br/>Acquired evidence · metadata · custody hash chain"]
+    Trusted["Separately protected checkpoint store<br/>Per-evidence hashes · custody head/count"]
+    Writer["Verified custody updates<br/>Check existing history before each recorded append"]
     Parsers["Platform detection and parser adapters"]
     Evidence["Normalized evidence<br/>Common records · coverage · raw provenance"]
     Analysis["Forensic analysis<br/>Navigation · operations · commands · findings"]
@@ -46,19 +55,38 @@ flowchart TD
     Model["Compatible trajectory checkpoint"]
     Forecast["Optional trajectory inference"]
     Appendix["Forecast JSON + HTML appendix<br/>Model estimates"]
+    Verify{"Evidence, metadata and custody<br/>match the protected checkpoint?"}
+    Manifest["Completion manifest<br/>Custody verification snapshot · artifact hashes"]
+    Stop["Stop with an error"]
 
     Logs --> Acquire --> Parsers --> Evidence --> Analysis --> JSON --> HTML
+    Acquire --> Case
+    Acquire -- "create reference" --> Trusted
     Media -. "media report" .-> HTML
+    Media -. "individual file acquisition" .-> Case
     HTML -. "--pdf" .-> PDF
     Evidence -. "trajectory observations" .-> Forecast
     Model --> Forecast --> Appendix
+    Analysis -. "analysis event" .-> Writer
+    Media -. "media event" .-> Writer
+    Forecast -. "forecast event" .-> Writer
+    HTML -. "report event" .-> Writer
+    Writer -- "append verified event" --> Case
+    Writer -- "advance reference" --> Trusted
+    Case --> Verify
+    Trusted --> Verify
+    HTML --> Verify
+    PDF -. "when requested" .-> Verify
+    Appendix -. "when requested" .-> Verify
+    Verify -- "Yes" --> Manifest
+    Verify -- "No" --> Stop
 
     classDef input fill:#eff6ff,stroke:#2563eb,color:#172554
     classDef processing fill:#ecfdf5,stroke:#059669,color:#064e3b
     classDef output fill:#f5f3ff,stroke:#7c3aed,color:#2e1065
     class Logs,Media,Model input
-    class Acquire,Parsers,Evidence,Analysis,Forecast processing
-    class JSON,HTML,PDF,Appendix output
+    class Acquire,Parsers,Evidence,Analysis,Forecast,Writer,Verify processing
+    class JSON,HTML,PDF,Appendix,Case,Trusted,Manifest output
 ```
 
 ## Quick start
@@ -86,20 +114,25 @@ python3 -m cli.main process --input /path/to/flight.ulg
 The command acquires and verifies the log, detects its format, runs normalized
 analysis, generates JSON and HTML reports with available plots, rechecks the
 acquired log's hash, and records the output hashes in a completion manifest.
+It also verifies acquisition metadata and the custody chain against the
+separately protected checkpoint, including individually acquired media.
 The terminal prints the report location.
 
 ```mermaid
 flowchart TD
     Input["Supply a flight log"] --> Validate["Validate path and supported format"]
     Validate --> Acquire["Acquire forensic copy<br/>Write metadata and custody records"]
-    Acquire --> Verify{"Copy hash matches source?"}
+    Acquire -- "create reference" --> Trusted["Separately protected checkpoint"]
+    Acquire --> Verify{"Source/copy hashes and<br/>initial custody seal valid?"}
     Verify -- "No" --> Stop["Stop with an error"]
-    Verify -- "Yes" --> Analyze["Parse, normalize and analyze the copy"]
-    Analyze --> Extras["Run requested media and forecast stages"]
-    Extras --> Report["Generate HTML and available plots<br/>Export PDF when requested"]
-    Report --> Recheck{"Acquired log hash unchanged?"}
+    Verify -- "Yes" --> Analyze["Parse, normalize and analyze the copy<br/>Verify and record analysis event"]
+    Analyze --> Extras["Run requested media and forecast stages<br/>Verify and record stage events"]
+    Extras --> Report["Generate requested HTML/PDF reports and plots<br/>Verify and record report event"]
+    Report -- "verified appends advance reference" --> Trusted
+    Report --> Recheck{"Acquired log / individual media,<br/>metadata and custody match<br/>the protected checkpoint?"}
+    Trusted --> Recheck
     Recheck -- "No" --> Stop
-    Recheck -- "Yes" --> Manifest["Write completion manifest<br/>Artifact paths and SHA-256 hashes"]
+    Recheck -- "Yes" --> Manifest["Write completion manifest<br/>Custody snapshot · artifact paths · SHA-256 hashes"]
     Manifest --> Open["Open forensic_report.html"]
 ```
 
@@ -422,6 +455,10 @@ flight CSVs are not registered flight-log formats.
 
 ## Reports and outputs
 
+The [physical F405 example](reports/examples/betaflight_f405/README.md) includes
+the original Betaflight log, a 45-section inventory, signal plots and PDF reports.
+Detailed normalized analysis covers section 3; the inventory covers the full dump.
+
 <p align="center">
   <img src="docs/images/report-preview.png" alt="First page of a generated forensic PDF showing case information, evidence SHA-256 and provenance" width="620">
 </p>
@@ -496,4 +533,5 @@ Tests requiring unavailable tools or external samples may be skipped.
 - [Media extraction, telemetry, and filesystem analysis](MEDIA_EXTRACTOR.md)
 - [Trajectory training, evaluation, and inference](ml/README.md)
 - [Example forensic and GRU reports](reports/examples/pixhawk6c_mini/README.md)
+- [Physical Betaflight F405 log and reports](reports/examples/betaflight_f405/README.md)
 - [Validation results](reports/validation_summary.json)

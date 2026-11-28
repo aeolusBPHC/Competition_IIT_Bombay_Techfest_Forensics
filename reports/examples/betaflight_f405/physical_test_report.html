@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Physical F405 Blackbox examination</title>
+<style>body{font:15px Arial,sans-serif;color:#172b46;max-width:1100px;margin:32px auto;padding:20px}
+h1,h2{color:#142b45}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #cbd5e1;padding:7px;text-align:left}
+th{background:#eef2f7}img{max-width:100%}code{overflow-wrap:anywhere}.notice{background:#fff7e5;padding:14px}
+@media print{body{margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}}</style>
+<h1>Physical F405 Blackbox examination</h1>
+<p>Generated 2026-11-28T19:21:44.073486+00:00. Scope: complete-dump inventory and detailed examination of section 3.</p>
+<h2>Evidence and hardware attribution</h2>
+<table><tr><th>Item</th><th>Observation</th></tr>
+<tr><td>Supplied file</td><td>BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL</td></tr>
+<tr><td>Size</td><td>16,777,216 bytes</td></tr>
+<tr><td>SHA-256</td><td><code>4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13</code></td></tr>
+<tr><td>All 45 section headers</td><td>DAKE DAKEFPVF405; Betaflight 4.5.1 (norevision) STM32F405</td></tr>
+<tr><td>Original firmware-type field</td><td>Cleanflight; explicit Betaflight revision provides platform attribution.</td></tr>
+<tr><td>Physical test context</td><td>User states this file was extracted after flying a drone with an F405 flight controller.</td></tr>
+<tr><td>Flight date</td><td>Not established: the internal calendar timestamp is unset; filename is not treated as proof.</td></tr>
+<tr><td>Extraction method</td><td>Not yet provided by the operator.</td></tr>
+<tr><td>Preservation</td><td>Source and acquired-copy hashes match; the supplied original remains unchanged. Session derivatives retain source offsets and SHA-256 values.</td></tr></table>
+<h2>Complete-dump results</h2>
+<p>Decoded 560,365 main frames, 135 slow frames and 144 events.
+No GPS or home-position frames were decoded. There are 45 recording sections, which are not automatically classified as 45 flown missions.</p>
+<p>33 sections have a normal end marker; 9 require diagnostic review;
+2 contain headers without accepted main frames; 1 has a truncated tail.</p>
+<img src="plots/recording_spans.png" alt="Decoded recording span and diagnostic status for each of the 45 sections">
+<p class="notice">Diagnostic flags and missing end markers do not establish malicious alteration. The final section ends inside a frame at the end of the supplied file.
+Individual section clocks are kept separate. The unset calendar timestamp and filename do not establish the flight date.</p>
+<h2>Detailed section-3 examination</h2>
+<p>Section 3 is the longest recording with a normal end marker: 85,310 main frames spanning 86.479 seconds.
+The standard toolkit workflow completed acquisition, normalized analysis, HTML reporting and custody verification for this derivative.</p>
+<img src="plots/session_03_signals.png" alt="Recorded section-3 motor commands, gyro channels, firmware battery voltage and current">
+<p>Voltage range: 20.20–22.87 V; current range: 0.00–14.41 A, as reported by the firmware.
+These conversions do not independently verify the board's sensor calibration. Motor and gyro traces retain native units.</p>
+<p>For Betaflight 4.5.1, voltage and current are meter values in 0.01 V and 0.01 A units. The local compatibility correction uses those units and keeps each section's calibration headers separate.
+The original headers remain preserved. See the firmware's <a href="https://github.com/betaflight/betaflight/blob/4.5.1/src/main/blackbox/blackbox.c">Blackbox writer</a>,
+<a href="https://github.com/betaflight/betaflight/blob/4.5.1/src/main/sensors/voltage.h">voltage definitions</a> and <a href="https://github.com/betaflight/betaflight/blob/4.5.1/src/main/sensors/current.h">current definitions</a>.</p>
+<p><strong>ML trajectory forecast:</strong> unavailable from this file, because no GPS or native metric position trajectory is recorded. Body gyro and acceleration measurements do not establish a georeferenced flight path.</p>
+<p><a href="session_03_report/forensic_report.html">Standard section-3 forensic report</a> ·
+<a href="session_03_report/forensic_report.pdf">Section-3 PDF</a> ·
+<a href="session_inventory.json">Full inventory with offsets, hashes and decoder diagnostics</a> ·
+<a href="session_inventory.csv">Inventory CSV</a> ·
+<a href="physical_validation_summary.json">Validation summary</a></p>
+<h2>Recording-section inventory</h2><table><thead><tr><th>Section</th><th>Main frames</th><th>Span (s)</th><th>Decoder status</th></tr></thead><tbody><tr><td>1</td><td>1,612</td><td>1.636</td><td>End marker present</td></tr><tr><td>2</td><td>3,978</td><td>4.040</td><td>Review diagnostics</td></tr><tr><td>3</td><td>85,310</td><td>86.479</td><td>End marker present</td></tr><tr><td>4</td><td>21,549</td><td>21.860</td><td>End marker present</td></tr><tr><td>5</td><td>23,131</td><td>23.459</td><td>End marker present</td></tr><tr><td>6</td><td>39,045</td><td>39.619</td><td>End marker present</td></tr><tr><td>7</td><td>529</td><td>0.536</td><td>End marker present</td></tr><tr><td>8</td><td>11,192</td><td>11.366</td><td>End marker present</td></tr><tr><td>9</td><td>18,802</td><td>19.093</td><td>End marker present</td></tr><tr><td>10</td><td>2,213</td><td>2.246</td><td>End marker present</td></tr><tr><td>11</td><td>537</td><td>0.544</td><td>End marker present</td></tr><tr><td>12</td><td>37,446</td><td>38.008</td><td>Review diagnostics</td></tr><tr><td>13</td><td>486</td><td>0.491</td><td>End marker present</td></tr><tr><td>14</td><td>347</td><td>0.350</td><td>Review diagnostics</td></tr><tr><td>15</td><td>348</td><td>0.351</td><td>End marker present</td></tr><tr><td>16</td><td>490</td><td>0.495</td><td>End marker present</td></tr><tr><td>17</td><td>20,170</td><td>20.441</td><td>End marker present</td></tr><tr><td>18</td><td>0</td><td>Unavailable</td><td>Header only</td></tr><tr><td>19</td><td>316</td><td>0.320</td><td>End marker present</td></tr><tr><td>20</td><td>31,627</td><td>32.111</td><td>Review diagnostics</td></tr><tr><td>21</td><td>1,576</td><td>1.597</td><td>End marker present</td></tr><tr><td>22</td><td>42,257</td><td>42.853</td><td>End marker present</td></tr><tr><td>23</td><td>27,952</td><td>28.342</td><td>End marker present</td></tr><tr><td>24</td><td>2,880</td><td>2.919</td><td>End marker present</td></tr><tr><td>25</td><td>6,012</td><td>6.099</td><td>End marker present</td></tr><tr><td>26</td><td>37,085</td><td>37.627</td><td>Review diagnostics</td></tr><tr><td>27</td><td>25,571</td><td>25.950</td><td>Review diagnostics</td></tr><tr><td>28</td><td>375</td><td>0.379</td><td>Review diagnostics</td></tr><tr><td>29</td><td>13,463</td><td>13.620</td><td>Review diagnostics</td></tr><tr><td>30</td><td>27,580</td><td>27.943</td><td>End marker present</td></tr><tr><td>31</td><td>0</td><td>Unavailable</td><td>Header only</td></tr><tr><td>32</td><td>25,471</td><td>25.829</td><td>Review diagnostics</td></tr><tr><td>33</td><td>102</td><td>0.102</td><td>End marker present</td></tr><tr><td>34</td><td>31</td><td>0.030</td><td>End marker present</td></tr><tr><td>35</td><td>4</td><td>0.003</td><td>End marker present</td></tr><tr><td>36</td><td>407</td><td>0.412</td><td>End marker present</td></tr><tr><td>37</td><td>998</td><td>1.010</td><td>End marker present</td></tr><tr><td>38</td><td>15</td><td>0.014</td><td>End marker present</td></tr><tr><td>39</td><td>202</td><td>0.204</td><td>End marker present</td></tr><tr><td>40</td><td>775</td><td>0.785</td><td>End marker present</td></tr><tr><td>41</td><td>1,019</td><td>1.033</td><td>End marker present</td></tr><tr><td>42</td><td>173</td><td>0.175</td><td>End marker present</td></tr><tr><td>43</td><td>750</td><td>0.761</td><td>End marker present</td></tr><tr><td>44</td><td>374</td><td>0.379</td><td>End marker present</td></tr><tr><td>45</td><td>46,165</td><td>46.800</td><td>Truncated tail</td></tr></tbody></table>
+<h2>Custody scope</h2><p>Software acquisition verifies the source/copy hash and uses a hash-chained custody ledger with a separately stored trusted checkpoint.
+This does not assert hardware write blocking, authenticate operator identity, or independently prove that every recording was made in flight.</p>
+</html>

@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": 1,
+    "event": "EVIDENCE_ACQUIRED",
+    "timestamp_utc": "2026-11-28T19:09:42.612235+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "description": "Digital evidence acquired.",
+    "previous_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "event_hash": "71eae2a3012cb7d588f0c36a3ef48eac310f61b3e88a601690796b440cd29bf4"
+  },
+  {
+    "event_id": 2,
+    "event": "HASH_CALCULATED",
+    "timestamp_utc": "2026-11-28T19:09:42.612235+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "algorithm": "SHA-256",
+    "hash": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+    "previous_event_hash": "71eae2a3012cb7d588f0c36a3ef48eac310f61b3e88a601690796b440cd29bf4",
+    "event_hash": "05944b98a6d79023529919a6b5e4e904d2b1ea6ddead5594c3ab672074ff6552"
+  },
+  {
+    "event_id": 3,
+    "event": "FORENSIC_COPY_CREATED",
+    "timestamp_utc": "2026-11-28T19:09:42.612235+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "copy": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/repository/cases/PHYSICAL-BETAFLIGHT-F405-20261129/EVD-20261128-190942-6bd0d5c50728/evidence/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL",
+    "previous_event_hash": "05944b98a6d79023529919a6b5e4e904d2b1ea6ddead5594c3ab672074ff6552",
+    "event_hash": "e83bf99148beb26c5b80bf24f3fd4977f8eedf13150229338d09120c5bd855b7"
+  },
+  {
+    "event_id": 4,
+    "event": "INTEGRITY_VERIFIED",
+    "timestamp_utc": "2026-11-28T19:09:42.612235+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "original_hash": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+    "copy_hash": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+    "verified": true,
+    "previous_event_hash": "e83bf99148beb26c5b80bf24f3fd4977f8eedf13150229338d09120c5bd855b7",
+    "event_hash": "5173a39e9a582fbbeaa5edab35df5716a6884a0671886e34268cfc7c141ee52d"
+  },
+  {
+    "event_id": 5,
+    "event": "SESSION_INVENTORY_GENERATED",
+    "timestamp_utc": "2026-11-28T19:09:58.947511+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "description": "Decoded the supplied multi-session dump independently by recording section; preserved hash-linked session derivatives.",
+    "details": {
+      "inventory_sha256": "597e3b400dbe793ea15518d58a8c9490dc02d5f986a1ee455b87cc834329f1c8",
+      "session_count": 45
+    },
+    "previous_event_hash": "5173a39e9a582fbbeaa5edab35df5716a6884a0671886e34268cfc7c141ee52d",
+    "event_hash": "c4d316788c0b60691d3947707242592c9b1ee606d1ec97a200590788a0a06b77"
+  },
+  {
+    "event_id": 6,
+    "event": "PHYSICAL_REPORT_GENERATED",
+    "timestamp_utc": "2026-11-28T19:21:44.102482+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "description": "Generated full-dump inventory summary and raw-signal plots; detailed standard report covers section 3 only.",
+    "details": {
+      "html_sha256": "2fbe431946deea129ca01e4936e9b536f825512b10609a586ca880926e0fd763",
+      "validation_summary_sha256": "fbdf5256ea7a6fada3924e7c6c82c3357de2ac088181c6dac73e8c28fbc894dc",
+      "section_03_manifest_sha256": "2527bfe680a80ef028d4e50724bb001fcc9e93ce0e3fbfcdf53b051fa58f3068"
+    },
+    "previous_event_hash": "c4d316788c0b60691d3947707242592c9b1ee606d1ec97a200590788a0a06b77",
+    "event_hash": "ee771eabe72534cd5672aa749c30bea82448df744acec38703116ebcc158e3a5"
+  },
+  {
+    "event_id": 7,
+    "event": "EXAMINATION_VALIDATED",
+    "timestamp_utc": "2026-11-28T19:24:19.833918+00:00",
+    "operator": "local-examination",
+    "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+    "description": "Verified original and derivative hashes, report artifacts, custody chains and final compatibility regression results.",
+    "details": {
+      "summary_pdf_sha256": "4a359093f2d583549ed1a65037586465d5c4e662b01fc4ba56e68c277baf5092",
+      "regression_xml_sha256": "4fa8a62922415af36cd45c62c8d078bbf132865edc8e5d8c62998e631752b8c6",
+      "tests_passed": 345,
+      "tests_skipped": 1
+    },
+    "previous_event_hash": "ee771eabe72534cd5672aa749c30bea82448df744acec38703116ebcc158e3a5",
+    "event_hash": "4b40d28253fab58a4cb0429f72fe3fbd13625319c9b41b1303eb8a91f3e4ec9c"
+  }
+]

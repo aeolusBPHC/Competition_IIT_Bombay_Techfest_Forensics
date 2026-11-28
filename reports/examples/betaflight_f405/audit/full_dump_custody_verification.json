@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "case_id": "PHYSICAL-BETAFLIGHT-F405-20261129",
+  "evidence_id": "EVD-20261128-190942-6bd0d5c50728",
+  "event_count": 7,
+  "head_hash": "4b40d28253fab58a4cb0429f72fe3fbd13625319c9b41b1303eb8a91f3e4ec9c",
+  "evidence_sha256": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+  "checkpoint_sha256": "7e50930f6af909ee7c867fed31617040fdc3e520332a6af66a0397c4dc392079",
+  "checkpoint": "/home/srujan-mishrikotkar/Projects/drone_forensics_trusted_checkpoints/5f8a1e1337f0b021a64be1b6cf1e4b295efe51195269577388ea96ffdda7466d.json",
+  "custody_ledger": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/repository/cases/PHYSICAL-BETAFLIGHT-F405-20261129/EVD-20261128-190942-6bd0d5c50728/chain_of_custody.json",
+  "evidence_file": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/repository/cases/PHYSICAL-BETAFLIGHT-F405-20261129/EVD-20261128-190942-6bd0d5c50728/evidence/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL"
+}

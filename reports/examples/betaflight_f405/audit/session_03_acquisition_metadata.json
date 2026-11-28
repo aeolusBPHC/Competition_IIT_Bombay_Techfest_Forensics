@@ -1,0 +1,16 @@
+{
+    "case_id": "PHYSICAL-F405-SESSION-03",
+    "evidence_id": "EVD-20261128-191715-0d1cba531e2c",
+    "source": "/home/srujan-mishrikotkar/Projects/drone_forensics_physical_runs/betaflight_f405_20261129/session_derivatives/session_03.bbl",
+    "acquired_file": "/home/srujan-mishrikotkar/Projects/drone_forensics_betaflight/repository/cases/PHYSICAL-F405-SESSION-03/EVD-20261128-191715-0d1cba531e2c/evidence/session_03.bbl",
+    "filename": "session_03.bbl",
+    "file_size_bytes": 2541019,
+    "hash_algorithm": "SHA-256",
+    "original_hash": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "forensic_copy_hash": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+    "integrity_verified": true,
+    "acquisition_timestamp_utc": "2026-11-28T19:17:15.522903+00:00",
+    "operator": "local-examination",
+    "custody_schema_version": 1,
+    "custody_checkpoint": "/home/srujan-mishrikotkar/Projects/drone_forensics_trusted_checkpoints/9289724526ed4c9fd1b9c0d6ee08db1f1dd28834f91b825a7e7269108b73e83d.json"
+}

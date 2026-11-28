@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-28T19:46:52.687684+00:00",
+  "base_commit": "24a7732e7ad618e103c16323c7d38848be9cd159",
+  "scope": "Compact physical-F405 publication: complete-dump inventory and section-3 detailed report.",
+  "original_log": {
+    "path": "repository/physical_logs/betaflight_f405/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL",
+    "sha256": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13"
+  },
+  "results": {
+    "recording_sections": 45,
+    "decoded_main_records": 560365,
+    "detailed_section": 3,
+    "trajectory_forecast": "Unavailable: no GPS/native position trajectory.",
+    "regression": {
+      "passed": 345,
+      "skipped": 1,
+      "skip_reason": "Optional GoPro sample not supplied."
+    }
+  },
+  "omitted_artifacts": [
+    {
+      "path": "session_03_report/normalized_report.json",
+      "size_bytes": 642161397,
+      "sha256": "3db63b8c8d9bd1df28d714017ec63d09eca246de758e03fe55ab5bb0da337777",
+      "reason": "Large normalized evidence JSON excluded from the selected compact distribution; regenerate from the included session-3 derivative."
+    }
+  ],
+  "trust_scope": "Distribution hashes do not replace an independently protected custody checkpoint. Trusted checkpoint files are not distributed.",
+  "files": {
+    "README.md": {
+      "sha256": "75e41785b5cfa95ba0da2c69efc5c67d986658197d45928a802be3931d184d18",
+      "size_bytes": 25746
+    },
+    ".gitattributes": {
+      "sha256": "2238fbbd55105b8b2c897a68c6c4c174c2c1b2b9a6c3c3bc144f48ccb7351e89",
+      "size_bytes": 643
+    },
+    "platform_parsers/betaflight/blackbox_parser.py": {
+      "sha256": "670fc21be41751cea48cc31427bd965dd5c9108aa25a35909c78a8df19de5e86",
+      "size_bytes": 28738
+    },
+    "tests/test_betaflight_legacy_headers.py": {
+      "sha256": "34be788da424966cf5565cc24802a8261ae59ef427b6cd738dd08571b9aa8364",
+      "size_bytes": 3899
+    },
+    "reports/examples/betaflight_f405/README.md": {
+      "sha256": "ad826fd54e05bfc97f74a2c4f5bfe65a818fd0b92257451e915173b786af7ff7",
+      "size_bytes": 4910
+    },
+    "reports/examples/betaflight_f405/README.md.sha256": {
+      "sha256": "880613d516028c8ff69d60762abf30725ae3684315bdf29fdd1f02e22ac45d22",
+      "size_bytes": 76
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_acquisition_metadata.json": {
+      "sha256": "037541828b578a1a90bef9c18bfb9e879e0afef4c127b02da3ed20ee21e74378",
+      "size_bytes": 1127
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_acquisition_metadata.json.sha256": {
+      "sha256": "f20ce16b94a41df0618087f6bbdb7657506843f2be087a94fb1b0b70afdfda11",
+      "size_bytes": 102
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_chain_of_custody.json": {
+      "sha256": "0f017790a8b6941c100b65f5bf498fcba29cd955303051ef9106b4642a212383",
+      "size_bytes": 4511
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_chain_of_custody.json.sha256": {
+      "sha256": "1dde71ed76fc014e52aa89d60e3722738c19c7f0a8ff56054d05681814b2d1c7",
+      "size_bytes": 98
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_custody_verification.json": {
+      "sha256": "34d6b2c769ed601f872e411629340a8b2f9a36347d7947c81b4d33c6f95cadd5",
+      "size_bytes": 1047
+    },
+    "reports/examples/betaflight_f405/audit/full_dump_custody_verification.json.sha256": {
+      "sha256": "e3a39cc96d77e105cca2d18925a9840df479a54372d542e35f474f2fd11297a0",
+      "size_bytes": 102
+    },
+    "reports/examples/betaflight_f405/audit/original_examination_manifest.json": {
+      "sha256": "dc7d994691c423227a4354f56f90d58ec8256b1798f2c0833eab401ec430633b",
+      "size_bytes": 10922
+    },
+    "reports/examples/betaflight_f405/audit/original_examination_manifest.json.sha256": {
+      "sha256": "21d7d0472d1a8a2db4c756994d64bd695d304fc1cf979686996cc84bde4fe34a",
+      "size_bytes": 101
+    },
+    "reports/examples/betaflight_f405/audit/original_session_03_run_manifest.json": {
+      "sha256": "2527bfe680a80ef028d4e50724bb001fcc9e93ce0e3fbfcdf53b051fa58f3068",
+      "size_bytes": 2869
+    },
+    "reports/examples/betaflight_f405/audit/original_session_03_run_manifest.json.sha256": {
+      "sha256": "402be71f95e330ef8079a88c41d391dbb1e1e137ec7728ea72f707316aefc81b",
+      "size_bytes": 104
+    },
+    "reports/examples/betaflight_f405/audit/session_03_acquisition_metadata.json": {
+      "sha256": "7b18131e88652f9c0d3dc591ad37d9792d0f664b4e6adb527b0270019702f54a",
+      "size_bytes": 1050
+    },
+    "reports/examples/betaflight_f405/audit/session_03_acquisition_metadata.json.sha256": {
+      "sha256": "65401ed85c2a0fea9808f75e7c3eff930a393d0161b431739818e32907c33260",
+      "size_bytes": 103
+    },
+    "reports/examples/betaflight_f405/audit/session_03_chain_of_custody.json": {
+      "sha256": "6274bad289444b7c7641ccae267925890788a6141baaf85f79c0436194b6d904",
+      "size_bytes": 3309
+    },
+    "reports/examples/betaflight_f405/audit/session_03_chain_of_custody.json.sha256": {
+      "sha256": "1e92af1c9bcc2e67cd48e38ac1a44b490360b0d4ed3e48401312b79d1ed2249b",
+      "size_bytes": 99
+    },
+    "reports/examples/betaflight_f405/audit/session_03_custody_verification.json": {
+      "sha256": "65802cf9c461bfd5520fd423f6ac5520a5cb376fa631a389ac6263dc90a809e5",
+      "size_bytes": 929
+    },
+    "reports/examples/betaflight_f405/audit/session_03_custody_verification.json.sha256": {
+      "sha256": "00331d510e99de32681c149d4845409495dba7aba77a45e0befd3f16e1aa15e1",
+      "size_bytes": 103
+    },
+    "reports/examples/betaflight_f405/physical_test_report.html": {
+      "sha256": "2fbe431946deea129ca01e4936e9b536f825512b10609a586ca880926e0fd763",
+      "size_bytes": 8294
+    },
+    "reports/examples/betaflight_f405/physical_test_report.html.sha256": {
+      "sha256": "039d7258ba07d0d69161116c64981caa779dd3fde40516293b2546981b736f16",
+      "size_bytes": 92
+    },
+    "reports/examples/betaflight_f405/physical_test_report.pdf": {
+      "sha256": "4a359093f2d583549ed1a65037586465d5c4e662b01fc4ba56e68c277baf5092",
+      "size_bytes": 369405
+    },
+    "reports/examples/betaflight_f405/physical_test_report.pdf.sha256": {
+      "sha256": "9334187680c4ef754d588ab8135695089d2efdafeca99aa1b12c313c5c438def",
+      "size_bytes": 91
+    },
+    "reports/examples/betaflight_f405/physical_validation_summary.json": {
+      "sha256": "fbdf5256ea7a6fada3924e7c6c82c3357de2ac088181c6dac73e8c28fbc894dc",
+      "size_bytes": 1505
+    },
+    "reports/examples/betaflight_f405/physical_validation_summary.json.sha256": {
+      "sha256": "42a5f49131251d1af1791e5985c4fa4f46ccfc677f548740b5cb15c5c4e3fe5f",
+      "size_bytes": 99
+    },
+    "reports/examples/betaflight_f405/plots/recording_spans.png": {
+      "sha256": "3a334af48cb5cac49b16c1f281af53d1521c0fddba25d296a7dadb9d72efcc37",
+      "size_bytes": 59960
+    },
+    "reports/examples/betaflight_f405/plots/recording_spans.png.sha256": {
+      "sha256": "5a7bf1857c271505009c88914074ab4031a1986fb27cda194a775d327951f3ba",
+      "size_bytes": 86
+    },
+    "reports/examples/betaflight_f405/plots/session_03_signals.png": {
+      "sha256": "b921f97ffc4a5030b5b61c3c0aa8f20877dc3607430393b11fd1d06e5e24c862",
+      "size_bytes": 305367
+    },
+    "reports/examples/betaflight_f405/plots/session_03_signals.png.sha256": {
+      "sha256": "2245def5e645fba5ac04aa15254ce8fb54760c73a7681b6da8ed0339af222ffb",
+      "size_bytes": 89
+    },
+    "reports/examples/betaflight_f405/regression_results.txt": {
+      "sha256": "074f46c4391c5595de3fa3139f3b17836666316de59de890b3c59666752548f6",
+      "size_bytes": 443
+    },
+    "reports/examples/betaflight_f405/regression_results.txt.sha256": {
+      "sha256": "591e4862b9352b8cd55fc2d2fcede5616d751de5dc299ae72f2b188292f2f5f6",
+      "size_bytes": 89
+    },
+    "reports/examples/betaflight_f405/regression_results.xml": {
+      "sha256": "4fa8a62922415af36cd45c62c8d078bbf132865edc8e5d8c62998e631752b8c6",
+      "size_bytes": 42936
+    },
+    "reports/examples/betaflight_f405/regression_results.xml.sha256": {
+      "sha256": "b3db4d5c175e6317f0f182324822128fa8bbefc16ebdc0f5c342cc3d67033584",
+      "size_bytes": 89
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report.html": {
+      "sha256": "03dc83e56838f14c5f2560261e284b6f93b30111f472ad0bcffc1831e48819ed",
+      "size_bytes": 420128
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report.html.sha256": {
+      "sha256": "90694606434663821b5fb1f93df9403f9f6465b1364d4a0691e3e53bd2e8f4e3",
+      "size_bytes": 87
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report.pdf": {
+      "sha256": "5a5897145654cf5ee38b0a1ee46d66127abb6a6cff7e1906b5b157b377f565bb",
+      "size_bytes": 282393
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report.pdf.sha256": {
+      "sha256": "6261a37698c278b898662869da8c32f317b909dcf01448be29cc961dddb56a00",
+      "size_bytes": 86
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/battery_current_vs_time.png": {
+      "sha256": "71006ab346bac9eec94ea3806a6231c2ae7fa6f1f3ba0e96dfb8cf847847384f",
+      "size_bytes": 62468
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/battery_current_vs_time.png.sha256": {
+      "sha256": "fb5d7dbf39c96caf53def7f232ffc53305d729b7fa0d90657a32af559e43e4e6",
+      "size_bytes": 94
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/battery_voltage_vs_time.png": {
+      "sha256": "71c2cfc9b6935adf586d294d4945e53696e25623a7dffceed13767aa32a6d895",
+      "size_bytes": 45040
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/battery_voltage_vs_time.png.sha256": {
+      "sha256": "c190992f171199d3980a62b9262fb0f658474bc78a74510d59df481c53cbab96",
+      "size_bytes": 94
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/event_timeline.png": {
+      "sha256": "6744533bfba80901078ee1f14e688b56e78cf9acf91d603725e5a755a2384997",
+      "size_bytes": 34455
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/event_timeline.png.sha256": {
+      "sha256": "f22727dba4133becba42e06f99571ef6ab85200d67adcde6be9b447baa965ace",
+      "size_bytes": 85
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/state_timeline.png": {
+      "sha256": "56c2e37e791a4686296130f0eaa2e9601efad5ade364602a7f6e55b4832b5a02",
+      "size_bytes": 38732
+    },
+    "reports/examples/betaflight_f405/session_03_report/forensic_report_plots/state_timeline.png.sha256": {
+      "sha256": "3c87e4cafc6d915e59f60678257011a6b399602d473bfdb896f9c1015566ad53",
+      "size_bytes": 85
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_01.bbl": {
+      "sha256": "0be424305bb82c573b164d52a93a507f5726bbb6f9a49e84c00608dbb7dd2eca",
+      "size_bytes": 50751
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_01.bbl.sha256": {
+      "sha256": "f4760343e36f5cf6553015c4241ccde6f4d280a398087cc380ae573af5917811",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_02.bbl": {
+      "sha256": "9343103a900605c1b81b8d1ea55d414a89d1309372ff64dbc299169c22ae1a03",
+      "size_bytes": 119233
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_02.bbl.sha256": {
+      "sha256": "2f100556207613c4d70d75a13065020cdb71639841e892119394e37ac63f2bd5",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_03.bbl": {
+      "sha256": "a1bf8666892e702335a50583d8010fc85cc0e06abf5ef83a06c7be32facadb0f",
+      "size_bytes": 2541019
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_03.bbl.sha256": {
+      "sha256": "c65b1312f12a1df0cce4db5fcff29e3577caddbcce2f677d037f0c416e8e85e4",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_04.bbl": {
+      "sha256": "32c13777a1936f645ec2140ef62429625f18ac3328df2b37e7caa7a52560cdf9",
+      "size_bytes": 626644
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_04.bbl.sha256": {
+      "sha256": "8104faea4f069d4cabaa0ffcf28688ff2a9b707224af4b874f5a5a0f1e382f6e",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_05.bbl": {
+      "sha256": "1389742718c490b65367b628d2b181679077fbf415717371bf51dfae166e558e",
+      "size_bytes": 677515
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_05.bbl.sha256": {
+      "sha256": "14b8c36c2a845956dc90a20dae8484cfb51fd6d06721619bf3379b33170ffe7e",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_06.bbl": {
+      "sha256": "0890cb916895e9d4753c467dbaa64b8c43f4623df81129a0af93b3195a58b15c",
+      "size_bytes": 1163957
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_06.bbl.sha256": {
+      "sha256": "7aad413a2cb242a3a152ba62adb33e4412ad86e63b98824336d8e6b165391755",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_07.bbl": {
+      "sha256": "a0580eec317e87c506f241152cffd26ed02f2cc6ca4a53952b9ebb957664cc34",
+      "size_bytes": 21108
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_07.bbl.sha256": {
+      "sha256": "bd33ec3bec1769603bb65147d15a2fe811fd070a01ebf580c136730b5aa94c5f",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_08.bbl": {
+      "sha256": "eaec2f537c2b4f8aafca0f5f70116f177378b62d0d0646cc00fda7ab5dc56f45",
+      "size_bytes": 333514
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_08.bbl.sha256": {
+      "sha256": "575412e288155a4f8b1e7b6655d1baafdf5d35edc2ff430f1feb1c757cb647a8",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_09.bbl": {
+      "sha256": "dd579b06f222cc32443289b69008020ecc74566c064d80b2adedcb6e3d07d87b",
+      "size_bytes": 549134
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_09.bbl.sha256": {
+      "sha256": "3b1fe4e37b47279d442dd10f40c015d3a9a4f4d03724d6dd95d1af2e90dce35c",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_10.bbl": {
+      "sha256": "1d1e4c9e6c45a2d7152b4a875d67ace8881a0bdbdf7330001fbfd6a7bf23e4d5",
+      "size_bytes": 67974
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_10.bbl.sha256": {
+      "sha256": "81838bba5c79ea2bcc674917ef0d45f86dc21cc72d3dca7e9e29a15433cdb668",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_11.bbl": {
+      "sha256": "57e02bfccd77bccd57513f4d5942b71027df44ce2366527b70ebcddf4bad2aaa",
+      "size_bytes": 20858
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_11.bbl.sha256": {
+      "sha256": "216bd5f5f8bb634cc804807fe66d991ae037ef8d6094df4d24efe577403730e2",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_12.bbl": {
+      "sha256": "9ae6b76505969cca54951e4460c968967858f56ae62981985887cdb00a4a9bb3",
+      "size_bytes": 1119173
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_12.bbl.sha256": {
+      "sha256": "4dadc9b471f39fcb65aaf64116b0faaca87f768062246349af39d4a12e00f216",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_13.bbl": {
+      "sha256": "330adfff15432ec56826f3b2b0d038b398ac2dc0a114896edca7c44951c39f86",
+      "size_bytes": 19598
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_13.bbl.sha256": {
+      "sha256": "3142e769f62fde7e36ceb0b7fe3b6322cc520ce55b0cfaaace91f2080e20f399",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_14.bbl": {
+      "sha256": "d542cd7098ee34e56f18faa0b319d04862dd43cd6897bb6ffb11af39d35c7ca8",
+      "size_bytes": 17266
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_14.bbl.sha256": {
+      "sha256": "e7637416835b2adeeba0908ad53125ae9975a7c635aeb5ed52d0f1bcdde2d0b8",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_15.bbl": {
+      "sha256": "0d2873b586e645bb3a1917a0b591868f62800d093c23d1eb7d5d1ede82fbbf77",
+      "size_bytes": 15713
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_15.bbl.sha256": {
+      "sha256": "ff5734cc4c8195e39b5dfc7e5c97ed88cb1fe61867faea8ec91edaf5ff4266a3",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_16.bbl": {
+      "sha256": "bedf0a0460871ff36c3d488b2cb7b0dbfe51ac0bf72b03f8bdc64ba11933e21b",
+      "size_bytes": 19494
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_16.bbl.sha256": {
+      "sha256": "872d400e1b486d5c522055d69aac1634763b7b1ea64a417091433a6215eb657f",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_17.bbl": {
+      "sha256": "5c603e5adeaa6d9f628632f5a43a15e299cd18fb85e04452944983394a2b6a46",
+      "size_bytes": 598706
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_17.bbl.sha256": {
+      "sha256": "02367fc3fa789c7ad916164bcba861514597e35d4897e995a322fb4741265e33",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_18.bbl": {
+      "sha256": "5d871b12d3b93c46a06ff33bd200f0745e9acedc97e829c5d793ee447e9542c8",
+      "size_bytes": 2919
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_18.bbl.sha256": {
+      "sha256": "d47f2f983ab3149072333601445137e1ec8a1d3e8741df6e75bf4b5df37dddec",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_19.bbl": {
+      "sha256": "f5cd8e76231e452a9a7950dbf901ae9a1875eeec1a35355d4b55feb69f665ad4",
+      "size_bytes": 14701
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_19.bbl.sha256": {
+      "sha256": "3fe5361496ec7a3b826dc5d2f473d9b954ff7a83d21f8aa87ccfbe00d19b2007",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_20.bbl": {
+      "sha256": "45367cc9c455e752552c442f47affe9352d930a95aeaf668a55e901b1838c18f",
+      "size_bytes": 925427
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_20.bbl.sha256": {
+      "sha256": "ee06ddfde5c357aba25948ea1c8f095af01e75c59580d059e556f699f94691f9",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_21.bbl": {
+      "sha256": "e60bca101ff36d286c6b6c19c992aad94f19db2b78788b0d11406ec90b86aae6",
+      "size_bytes": 49836
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_21.bbl.sha256": {
+      "sha256": "6ffb0cff22ec9f67a7868867e4383fc23db4e8ebeae35e8440f21e25f88fd36e",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_22.bbl": {
+      "sha256": "1cd53891db26b85f9bb949ed43832886c841629f2f865f09ccbe6bfe02b3d6d5",
+      "size_bytes": 1212188
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_22.bbl.sha256": {
+      "sha256": "524f9f9424712f10113e07503d8840ec89f0531bb08d20e1b54efbfe3bb34fbf",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_23.bbl": {
+      "sha256": "8b71eb24dd7dd64cd5c0210d0180b6c3fcd43ca880d84c6ccea9146e0eddbc4c",
+      "size_bytes": 797714
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_23.bbl.sha256": {
+      "sha256": "43af560c3cca823aa4086c547a562bb79e0482714c7f743aa757701408be3c5c",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_24.bbl": {
+      "sha256": "87d34d1287c19317354dfa6cb19ffb50b09e9780dcdb068a773a8b73d4563b8e",
+      "size_bytes": 86154
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_24.bbl.sha256": {
+      "sha256": "68946f0e81ef15e18ada568d4018661d052751025e11e21f4ca0496a8a8fd52f",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_25.bbl": {
+      "sha256": "29bb072c8edecc297fd11279c5a29affddaefb4f3877a406573e953ea068648a",
+      "size_bytes": 181952
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_25.bbl.sha256": {
+      "sha256": "6dcebe863b077dd272537994ed168eeb596aa05cb9d3dce072ff6fa4bf2a8d0d",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_26.bbl": {
+      "sha256": "3eed2cb3695f116eca7c994ff27ffaf7130d85dcc25dc9a7eb3ab3ce76aa9ddb",
+      "size_bytes": 1071836
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_26.bbl.sha256": {
+      "sha256": "08a73683fa47f27c7377fe568468264a6c10eebd2987873a24eb70c91c7a8fc6",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_27.bbl": {
+      "sha256": "6008669ea1f36e7b91061433dd5077c258c35767eff1d5c3f8d3c04ec2a32d0c",
+      "size_bytes": 778240
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_27.bbl.sha256": {
+      "sha256": "1164ed408b685f30ce3298fb83234f0eaa91a82f879b1da9029bff1f00d60435",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_28.bbl": {
+      "sha256": "6b474207d8b934e57bb4d86290c42734eb9ccb0a3e9555608b2b96f6fb0c74a8",
+      "size_bytes": 18432
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_28.bbl.sha256": {
+      "sha256": "8f9a71cb05e2044f9add8fab50ec7ac181a574468f86584fe369c57b8d4b27ed",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_29.bbl": {
+      "sha256": "571f765d93da6d16ac8dd93029976c193671e5afbd97d5719b46510d50d250da",
+      "size_bytes": 413696
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_29.bbl.sha256": {
+      "sha256": "2d1443e99a7921a67ec61531d6933057a55385cdd633698f8bc34c287e0bafdc",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_30.bbl": {
+      "sha256": "63d540752c968757e40578f8fde957e7fe233d505e8ea2b37260b5b235a6c637",
+      "size_bytes": 853885
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_30.bbl.sha256": {
+      "sha256": "8c9bb70b5b53e06ca084808324a6ca16d79f93b1c777382480284f5700219ce6",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_31.bbl": {
+      "sha256": "a8f404e02a368727e92f20a458c4dace9759db0b3fbdbb15ac0dacfbea62f059",
+      "size_bytes": 4000
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_31.bbl.sha256": {
+      "sha256": "fbd188d5d8ca836dd54eb71357f744241747b8a974ca6ffdec6878e86fb42284",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_32.bbl": {
+      "sha256": "47ae118770b06032440971825ab7112cca68b6b22a9a1401476c8c45f5f71c98",
+      "size_bytes": 792803
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_32.bbl.sha256": {
+      "sha256": "3ad5519dc38e7d8566ae72a39ac306bf133fd906f0cd7dc4efad11c3f152c9d8",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_33.bbl": {
+      "sha256": "e3774341a8ca55e962b68c85e426df7d18872f1c799601c25440558d80b11083",
+      "size_bytes": 8709
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_33.bbl.sha256": {
+      "sha256": "6b516d3ccdbb55f7859cb94057414ae7fae7dfbf68ec7acfe733d939952885bb",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_34.bbl": {
+      "sha256": "e8cd3a932ae3642afbb99851ce814c11cf4a198a02b880a204999d640f914456",
+      "size_bytes": 6700
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_34.bbl.sha256": {
+      "sha256": "7e4d940034a03cb4be00067a9bab0ff577bb5ec2a04c3f2cf78d96fd56a8b398",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_35.bbl": {
+      "sha256": "e61359b4640563b728ffd02f894a30153bf27efa855ff82b1a0725db41f43171",
+      "size_bytes": 5925
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_35.bbl.sha256": {
+      "sha256": "66a92fa948748909981a77ce285227b2fb7f8cf8fa14ee9b6836c5c928dcc4e6",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_36.bbl": {
+      "sha256": "8f5e8f02b25b2e2637a081dea92c989379633ece9f60ff5691d23eb6ae72519e",
+      "size_bytes": 17296
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_36.bbl.sha256": {
+      "sha256": "593c13ed8c83f827000ac0406ef83cafc8dce2bfd175c5082e5652373e1345e6",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_37.bbl": {
+      "sha256": "ba4aec3d6da5b0dc09651fc0e0e5c1a6b84e718566c8ffa3acbbdafc4f6149d0",
+      "size_bytes": 33610
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_37.bbl.sha256": {
+      "sha256": "4e6648fe3b2e94f63b7285989e20b28a85defe5d71e5fb2da24932ec3e7ffe66",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_38.bbl": {
+      "sha256": "c32866188024c5636b9441b724b544f380b0e5eb3287b03e046674d419ab746c",
+      "size_bytes": 6239
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_38.bbl.sha256": {
+      "sha256": "f5f338ae6c38284444d6d4938b9b139d580b908387a957d19d3cd6054cbdb6d5",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_39.bbl": {
+      "sha256": "dcffea62ed219a31968073e45c5921ea6affcc6b092bbbf6486e2f77b540e7d9",
+      "size_bytes": 11499
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_39.bbl.sha256": {
+      "sha256": "880f968f2d5cd621eb12538c32d8bcc4ff77b4a626b0d305ccbca5d4e37ffea1",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_40.bbl": {
+      "sha256": "5377b8ec635076175a9894da408d89a64d41eff3c538ec7bf8bc668da4fbe129",
+      "size_bytes": 27489
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_40.bbl.sha256": {
+      "sha256": "16e18865ac63b5f93a03cc3f9d1fb56696e7cadfc8ca426cf73f521cb1e4398e",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_41.bbl": {
+      "sha256": "dd77a207f2459cc8a7a429df555c912c2f460ae80bb841a194f95886ccc7ab80",
+      "size_bytes": 34307
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_41.bbl.sha256": {
+      "sha256": "795d2b8fa61b5a9748f7438064015e3e3ae6fd14be7e73b88dd146f7cebb1072",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_42.bbl": {
+      "sha256": "2a8bd93318596711ab65c09b6e510ade226aeb11e21b7b19420b1511a5d84264",
+      "size_bytes": 10702
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_42.bbl.sha256": {
+      "sha256": "15753fa4d949fd772321c171cb869fba78e0218a72f83899ce0940acdb63ce69",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_43.bbl": {
+      "sha256": "67f54cbf0a05c00ecea4fe74fac2afebe36a3f9f9c659729e04672738ab7ef71",
+      "size_bytes": 26809
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_43.bbl.sha256": {
+      "sha256": "03cd16ea9a7880d9c9e84783f22aa0f622e434478bd9a33c7b3f0b35722e61fd",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_44.bbl": {
+      "sha256": "43eff41e84053d93f5ca87d2cb63b8ac37da2980e0d91558ea0c58dffc2794ce",
+      "size_bytes": 16245
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_44.bbl.sha256": {
+      "sha256": "2a1d7d69c6d46918cfb0aafa5c7c9f2acc8105f15b767dfa4029f65b8a79baeb",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_45.bbl": {
+      "sha256": "dafeb5d62f8674ef12a9ee508a5c50d7b8abb5ea626e699e1d3a9700b1720fc9",
+      "size_bytes": 1406246
+    },
+    "reports/examples/betaflight_f405/session_derivatives/session_45.bbl.sha256": {
+      "sha256": "100bbd683043782d8ac32b5a4c44cfc40d6ceae2389e9b3b9e8b60e6f1992bc7",
+      "size_bytes": 81
+    },
+    "reports/examples/betaflight_f405/session_inventory.csv": {
+      "sha256": "5909f8a5c8d44afe0f00370cc5ea3c53ce6902ccab9621e0ebb6d71fc80af069",
+      "size_bytes": 5755
+    },
+    "reports/examples/betaflight_f405/session_inventory.csv.sha256": {
+      "sha256": "344a1d327f6719cf94d4c22042251858a03d0b739fe325a11896d74c7ad8816c",
+      "size_bytes": 88
+    },
+    "reports/examples/betaflight_f405/session_inventory.json": {
+      "sha256": "597e3b400dbe793ea15518d58a8c9490dc02d5f986a1ee455b87cc834329f1c8",
+      "size_bytes": 99972
+    },
+    "reports/examples/betaflight_f405/session_inventory.json.sha256": {
+      "sha256": "711c71b00ceb3b4a727c4b10797b7f53f354d9a4d49dc4a5c33b02d28024b7ef",
+      "size_bytes": 89
+    },
+    "reports/examples/betaflight_f405/verify_publication.py": {
+      "sha256": "83d667989fe3793ea8fb52574815666367d9e3281230d2436e2b45acbcd11acb",
+      "size_bytes": 1205
+    },
+    "reports/examples/betaflight_f405/verify_publication.py.sha256": {
+      "sha256": "29a3b452412016cbf04dc9c8d9643fdd018694b3a37c314db2989e89b5ef94be",
+      "size_bytes": 88
+    },
+    "repository/physical_logs/betaflight_f405/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL": {
+      "sha256": "4921d4098a8dabbd7c8c862083f08650da9d14cdf86476d023c2a2d3c8238e13",
+      "size_bytes": 16777216
+    },
+    "repository/physical_logs/betaflight_f405/BTFL_BLACKBOX_LOG_20261118_190637_DAKEFPVF405.BBL.sha256": {
+      "sha256": "2a34c24323ce676057a1604971434a47c59370bac4cc01e1975c2dab920c55f6",
+      "size_bytes": 116
+    }
+  }
+}
