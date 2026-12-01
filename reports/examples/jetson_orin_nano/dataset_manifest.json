@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "title": "ARC-DVS Coastal Benchmark - Test split",
+    "doi": "10.5281/zenodo.17830310",
+    "url": "https://zenodo.org/records/17830310",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "creators": [
+      "Fernando Palacios",
+      "Ana Redondo Rodríguez",
+      "Hélder Rodríguez",
+      "Salvador Domínguez-Durante",
+      "Daniel Sanz-Merodio",
+      "Miguel López"
+    ],
+    "capture_provenance_url": "https://www.mdpi.com/1424-8220/26/21/7034",
+    "capture_provenance_section": "3.1.3",
+    "capture_provenance": "The paper describes a Jetson Orin Nano controlling FLIR Blackfly S and Prophesee EVK4 cameras and storing frame and event data aboard a DJI Matrice 350 RTK. This is documentary attribution, not a device identity inferred from PNG metadata."
+  },
+  "archive": {
+    "name": "ARCDVS_COASTAL_BENCHMARK_test.zip",
+    "url": "https://zenodo.org/api/records/17830310/files/ARCDVS_COASTAL_BENCHMARK_test.zip/content",
+    "size_bytes": 1182974760,
+    "publisher_checksum": "md5:7fe1a8bd4a6210566f2e927236a960a4",
+    "central_directory_sha256": "c17b9037ce1f4905c658d76d9b616d79d305fb533678e302db7159d02d8d74aa",
+    "full_archive_downloaded": false,
+    "full_archive_checksum_verified": false,
+    "png_count": 1230
+  },
+  "selection": "Every im0 PNG from all five recording folders, in both classic and events modalities; ten unmodified archive members. No tensors or annotation archives are downloaded.",
+  "members": [
+    {
+      "path": "Flight20240308Teresitas/classic/10_21_34/im0_cam2_FLIR.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240308Teresitas/classic/10_21_34/im0_cam2_FLIR.png",
+      "header_offset": 465,
+      "header_size": 150,
+      "compressed_size": 709620,
+      "size_bytes": 709405,
+      "compression": 8,
+      "crc32": "4f39795a",
+      "sha256": "4f6f194230749db8efe9abc0f5a1d9cdb4fe5884bd6583bd17aedb72b06a66af"
+    },
+    {
+      "path": "Flight20240308Teresitas/classic/10_51_45/im0_cam2_FLIR.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240308Teresitas/classic/10_51_45/im0_cam2_FLIR.png",
+      "header_offset": 96397951,
+      "header_size": 150,
+      "compressed_size": 703399,
+      "size_bytes": 703230,
+      "compression": 8,
+      "crc32": "6a8b9f39",
+      "sha256": "7ad851161786f633e7a8e435afe2e93a53b925f792e5acc5baa19c86f3fedc81"
+    },
+    {
+      "path": "Flight20240308Teresitas/events/10_21_34/im0_cam3_EventEVK4.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240308Teresitas/events/10_21_34/im0_cam3_EventEVK4.png",
+      "header_offset": 194731953,
+      "header_size": 154,
+      "compressed_size": 99965,
+      "size_bytes": 99930,
+      "compression": 8,
+      "crc32": "f96af255",
+      "sha256": "afb9cab6b828948aceba02261cd068ef3ac4c219e3f7ed61730d3e32e95585da"
+    },
+    {
+      "path": "Flight20240308Teresitas/events/10_51_45/im0_cam3_EventEVK4.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240308Teresitas/events/10_51_45/im0_cam3_EventEVK4.png",
+      "header_offset": 212271685,
+      "header_size": 154,
+      "compressed_size": 109619,
+      "size_bytes": 109584,
+      "compression": 8,
+      "crc32": "abda65bd",
+      "sha256": "ba01db603f6d205aec361e315a133444f636379cb88e6c49c703651a7ff8f111"
+    },
+    {
+      "path": "Flight20240312Socorro/classic/10_32_19/im0_cam2_FLIR.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240312Socorro/classic/10_32_19/im0_cam2_FLIR.png",
+      "header_offset": 490905439,
+      "header_size": 148,
+      "compressed_size": 771356,
+      "size_bytes": 771249,
+      "compression": 8,
+      "crc32": "6778b6f7",
+      "sha256": "a5b0229cd64e8e90927026cb55850e9208168dceb2b7c4d168e6936af906e108"
+    },
+    {
+      "path": "Flight20240312Socorro/events/10_32_19/im0_cam3_EventEVK4.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240312Socorro/events/10_32_19/im0_cam3_EventEVK4.png",
+      "header_offset": 598915952,
+      "header_size": 152,
+      "compressed_size": 75593,
+      "size_bytes": 75568,
+      "compression": 8,
+      "crc32": "17dcda04",
+      "sha256": "14cae83569cad1d4c0dc28fd1c580f4485de26808fc28757add2bf6dd10f0b48"
+    },
+    {
+      "path": "Flight20240416Jardin/classic/10_47_02/im0_cam2_FLIR.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240416Jardin/classic/10_47_02/im0_cam2_FLIR.png",
+      "header_offset": 736256631,
+      "header_size": 147,
+      "compressed_size": 703700,
+      "size_bytes": 703534,
+      "compression": 8,
+      "crc32": "e0efba0f",
+      "sha256": "5853377b4c5a65e99ef639a56aab23299e617e89c459009966eb9c98d45cb4f8"
+    },
+    {
+      "path": "Flight20240416Jardin/events/10_47_02/im0_cam3_EventEVK4.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240416Jardin/events/10_47_02/im0_cam3_EventEVK4.png",
+      "header_offset": 806809256,
+      "header_size": 151,
+      "compressed_size": 138989,
+      "size_bytes": 138944,
+      "compression": 8,
+      "crc32": "09157cfb",
+      "sha256": "cd85f248e234b2c6d837fcd40aa75f83850802e5953ce93d8155377d44c0ea59"
+    },
+    {
+      "path": "Flight20240503Roques/classic/10_09_10/im0_cam2_FLIR.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240503Roques/classic/10_09_10/im0_cam2_FLIR.png",
+      "header_offset": 957353942,
+      "header_size": 147,
+      "compressed_size": 690977,
+      "size_bytes": 690767,
+      "compression": 8,
+      "crc32": "39f0bae1",
+      "sha256": "427b66e1518f5fba5c372768349b6776cba84ddd5885b526884368c5d371d0df"
+    },
+    {
+      "path": "Flight20240503Roques/events/10_09_10/im0_cam3_EventEVK4.png",
+      "archive_member": "ARCDVS_COASTAL_BENCHMARK_test/Flight20240503Roques/events/10_09_10/im0_cam3_EventEVK4.png",
+      "header_offset": 1027773140,
+      "header_size": 151,
+      "compressed_size": 154275,
+      "size_bytes": 154225,
+      "compression": 8,
+      "crc32": "6f7e187f",
+      "sha256": "933292664eea2eaeaec8d6f293067c754418d0a0629fd24bf84d2ca684fbcd01"
+    }
+  ]
+}

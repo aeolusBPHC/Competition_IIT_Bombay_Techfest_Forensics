@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "source_integrity_reverified": true,
+  "sha256": {
+    "analysis_summary.json": "06e62369f8586b13aaa39494ad27b7aa740edc26079aedfd615e9fa7c80283e7",
+    "dataset_manifest.json": "09b13748059dad86930d03ef082bba045c46a2aaa3ba8b61130e8e21f16a629a",
+    "media_forensic_report.html": "bc2d974dcc27a56910b12a4b558dd3b3213812672ba691660881253b804eff17",
+    "media_forensic_report.pdf": "e02d86a8c3a34c92433d6d019a373c1e6d9b7024f4fb6626759c5978fc704545",
+    "media_forensic_report_assets/14cae83569cad1d4c0dc28fd1c580f4485de26808fc28757add2bf6dd10f0b48_im0_cam3_EventEVK4.png": "14cae83569cad1d4c0dc28fd1c580f4485de26808fc28757add2bf6dd10f0b48",
+    "media_forensic_report_assets/427b66e1518f5fba5c372768349b6776cba84ddd5885b526884368c5d371d0df_im0_cam2_FLIR.png": "427b66e1518f5fba5c372768349b6776cba84ddd5885b526884368c5d371d0df",
+    "media_forensic_report_assets/4f6f194230749db8efe9abc0f5a1d9cdb4fe5884bd6583bd17aedb72b06a66af_im0_cam2_FLIR.png": "4f6f194230749db8efe9abc0f5a1d9cdb4fe5884bd6583bd17aedb72b06a66af",
+    "media_forensic_report_assets/5853377b4c5a65e99ef639a56aab23299e617e89c459009966eb9c98d45cb4f8_im0_cam2_FLIR.png": "5853377b4c5a65e99ef639a56aab23299e617e89c459009966eb9c98d45cb4f8",
+    "media_forensic_report_assets/7ad851161786f633e7a8e435afe2e93a53b925f792e5acc5baa19c86f3fedc81_im0_cam2_FLIR.png": "7ad851161786f633e7a8e435afe2e93a53b925f792e5acc5baa19c86f3fedc81",
+    "media_forensic_report_assets/933292664eea2eaeaec8d6f293067c754418d0a0629fd24bf84d2ca684fbcd01_im0_cam3_EventEVK4.png": "933292664eea2eaeaec8d6f293067c754418d0a0629fd24bf84d2ca684fbcd01",
+    "media_forensic_report_assets/a5b0229cd64e8e90927026cb55850e9208168dceb2b7c4d168e6936af906e108_im0_cam2_FLIR.png": "a5b0229cd64e8e90927026cb55850e9208168dceb2b7c4d168e6936af906e108",
+    "media_forensic_report_assets/afb9cab6b828948aceba02261cd068ef3ac4c219e3f7ed61730d3e32e95585da_im0_cam3_EventEVK4.png": "afb9cab6b828948aceba02261cd068ef3ac4c219e3f7ed61730d3e32e95585da",
+    "media_forensic_report_assets/ba01db603f6d205aec361e315a133444f636379cb88e6c49c703651a7ff8f111_im0_cam3_EventEVK4.png": "ba01db603f6d205aec361e315a133444f636379cb88e6c49c703651a7ff8f111",
+    "media_forensic_report_assets/cd85f248e234b2c6d837fcd40aa75f83850802e5953ce93d8155377d44c0ea59_im0_cam3_EventEVK4.png": "cd85f248e234b2c6d837fcd40aa75f83850802e5953ce93d8155377d44c0ea59",
+    "media_report.json": "c30c585369440a2470b65ba0fcadf732f18097f379180f64159ed5fcf37c8ac5"
+  }
+}

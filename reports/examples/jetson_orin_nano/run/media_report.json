@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-01T17:04:43.559174+00:00",
+  "input": {
+    "path": "/home/srujan-mishrikotkar/Projects/drone_forensics_jetson/reports/examples/jetson_orin_nano/samples",
+    "type": "directory",
+    "sha256": null
+  },
+  "media_present": true,
+  "recovered_root": null,
+  "summary": {
+    "media_count": 10,
+    "by_kind": {
+      "image": 10
+    },
+    "deleted_recovered": 0,
+    "extension_mismatches": 0,
+    "with_position": 0,
+    "with_drone_telemetry": 0,
+    "flagged": 0,
+    "anomaly_count": 0,
+    "media_with_anomalies": 0,
+    "makes": []
+  },
+  "warnings": [],
+  "anomaly_thresholds": {
+    "position_disagreement_m": 50.0,
+    "max_ground_speed_m_s": 100.0,
+    "max_vertical_speed_m_s": 60.0
+  },
+  "items": [
+    {
+      "path": "Flight20240503Roques/classic/10_09_10/im0_cam2_FLIR.png",
+      "origin": "directory",
+      "size_bytes": 690767,
+      "sha256": "427b66e1518f5fba5c372768349b6776cba84ddd5885b526884368c5d371d0df",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1224,
+            1024
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240503Roques/events/10_09_10/im0_cam3_EventEVK4.png",
+      "origin": "directory",
+      "size_bytes": 154225,
+      "sha256": "933292664eea2eaeaec8d6f293067c754418d0a0629fd24bf84d2ca684fbcd01",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240312Socorro/classic/10_32_19/im0_cam2_FLIR.png",
+      "origin": "directory",
+      "size_bytes": 771249,
+      "sha256": "a5b0229cd64e8e90927026cb55850e9208168dceb2b7c4d168e6936af906e108",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1224,
+            1024
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240312Socorro/events/10_32_19/im0_cam3_EventEVK4.png",
+      "origin": "directory",
+      "size_bytes": 75568,
+      "sha256": "14cae83569cad1d4c0dc28fd1c580f4485de26808fc28757add2bf6dd10f0b48",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240308Teresitas/classic/10_21_34/im0_cam2_FLIR.png",
+      "origin": "directory",
+      "size_bytes": 709405,
+      "sha256": "4f6f194230749db8efe9abc0f5a1d9cdb4fe5884bd6583bd17aedb72b06a66af",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1224,
+            1024
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240308Teresitas/classic/10_51_45/im0_cam2_FLIR.png",
+      "origin": "directory",
+      "size_bytes": 703230,
+      "sha256": "7ad851161786f633e7a8e435afe2e93a53b925f792e5acc5baa19c86f3fedc81",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1224,
+            1024
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240308Teresitas/events/10_21_34/im0_cam3_EventEVK4.png",
+      "origin": "directory",
+      "size_bytes": 99930,
+      "sha256": "afb9cab6b828948aceba02261cd068ef3ac4c219e3f7ed61730d3e32e95585da",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240308Teresitas/events/10_51_45/im0_cam3_EventEVK4.png",
+      "origin": "directory",
+      "size_bytes": 109584,
+      "sha256": "ba01db603f6d205aec361e315a133444f636379cb88e6c49c703651a7ff8f111",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240416Jardin/classic/10_47_02/im0_cam2_FLIR.png",
+      "origin": "directory",
+      "size_bytes": 703534,
+      "sha256": "5853377b4c5a65e99ef639a56aab23299e617e89c459009966eb9c98d45cb4f8",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1224,
+            1024
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    },
+    {
+      "path": "Flight20240416Jardin/events/10_47_02/im0_cam3_EventEVK4.png",
+      "origin": "directory",
+      "size_bytes": 138944,
+      "sha256": "cd85f248e234b2c6d837fcd40aa75f83850802e5953ce93d8155377d44c0ea59",
+      "kind": "image",
+      "format": "PNG",
+      "mime": "image/png",
+      "extension_matches_content": true,
+      "analysis_method": "content-signature detection and format-specific parsers",
+      "metadata": {
+        "fields": {},
+        "serial_numbers": {},
+        "flags": [],
+        "drone_telemetry_present": false,
+        "telemetry_namespaces": [],
+        "raw": {
+          "exif": {},
+          "gps": {},
+          "xmp": {},
+          "pixel_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "telemetry": null,
+      "frame_timeline": null,
+      "embedded_telemetry": null,
+      "anomalies": [],
+      "sidecar_of": null,
+      "sidecars": [],
+      "errors": []
+    }
+  ]
+}

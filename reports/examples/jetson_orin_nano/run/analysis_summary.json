@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "generated_utc": "2026-12-01T17:04:43.698227+00:00",
+  "dataset_doi": "10.5281/zenodo.17830310",
+  "selection": "Every im0 PNG from all five recording folders, in both classic and events modalities; ten unmodified archive members. No tensors or annotation archives are downloaded.",
+  "analysis": {
+    "media_count": 10,
+    "by_kind": {
+      "image": 10
+    },
+    "deleted_recovered": 0,
+    "extension_mismatches": 0,
+    "with_position": 0,
+    "with_drone_telemetry": 0,
+    "flagged": 0,
+    "anomaly_count": 0,
+    "media_with_anomalies": 0,
+    "makes": []
+  },
+  "source_integrity_verified_before_and_after": true,
+  "verified_source_sha256": {
+    "Flight20240308Teresitas/classic/10_21_34/im0_cam2_FLIR.png": "4f6f194230749db8efe9abc0f5a1d9cdb4fe5884bd6583bd17aedb72b06a66af",
+    "Flight20240308Teresitas/classic/10_51_45/im0_cam2_FLIR.png": "7ad851161786f633e7a8e435afe2e93a53b925f792e5acc5baa19c86f3fedc81",
+    "Flight20240308Teresitas/events/10_21_34/im0_cam3_EventEVK4.png": "afb9cab6b828948aceba02261cd068ef3ac4c219e3f7ed61730d3e32e95585da",
+    "Flight20240308Teresitas/events/10_51_45/im0_cam3_EventEVK4.png": "ba01db603f6d205aec361e315a133444f636379cb88e6c49c703651a7ff8f111",
+    "Flight20240312Socorro/classic/10_32_19/im0_cam2_FLIR.png": "a5b0229cd64e8e90927026cb55850e9208168dceb2b7c4d168e6936af906e108",
+    "Flight20240312Socorro/events/10_32_19/im0_cam3_EventEVK4.png": "14cae83569cad1d4c0dc28fd1c580f4485de26808fc28757add2bf6dd10f0b48",
+    "Flight20240416Jardin/classic/10_47_02/im0_cam2_FLIR.png": "5853377b4c5a65e99ef639a56aab23299e617e89c459009966eb9c98d45cb4f8",
+    "Flight20240416Jardin/events/10_47_02/im0_cam3_EventEVK4.png": "cd85f248e234b2c6d837fcd40aa75f83850802e5953ce93d8155377d44c0ea59",
+    "Flight20240503Roques/classic/10_09_10/im0_cam2_FLIR.png": "427b66e1518f5fba5c372768349b6776cba84ddd5885b526884368c5d371d0df",
+    "Flight20240503Roques/events/10_09_10/im0_cam3_EventEVK4.png": "933292664eea2eaeaec8d6f293067c754418d0a0629fd24bf84d2ca684fbcd01"
+  },
+  "images_with_capture_time": 0,
+  "images_with_make_or_model": 0,
+  "pixel_sizes": [
+    [
+      1224,
+      1024
+    ],
+    [
+      1280,
+      720
+    ]
+  ],
+  "parser_error_count": 0,
+  "limits": [
+    "Capture hardware is attributed to the dataset paper, section 3.1.3; PNGs do not independently authenticate an Orin Nano.",
+    "These are ten published PNG members (five classic frames and five accumulated event images), not a raw camera stream or full storage acquisition.",
+    "Archive folder/file names are retained as labels, not interpreted as verified capture times or GPS coordinates.",
+    "The source directory is examined in place and rehashed; this demo does not create acquisition custody records or a protected checkpoint.",
+    "No flight log is paired with these images. No flight path, cross-modal alignment, neural detection, or trajectory forecast is inferred.",
+    "No review findings means no applicable check was triggered with the available metadata; it does not establish authenticity or absence of alteration.",
+    "Only selected ZIP members were downloaded. Their CRC and pinned SHA-256 values are verified; the publisher's full-archive MD5 was not verified."
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "Pillow": "13.0.0"
+  }
+}

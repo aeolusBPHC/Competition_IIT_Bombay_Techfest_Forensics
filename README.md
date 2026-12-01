@@ -534,4 +534,5 @@ Tests requiring unavailable tools or external samples may be skipped.
 - [Trajectory training, evaluation, and inference](ml/README.md)
 - [Example forensic and GRU reports](reports/examples/pixhawk6c_mini/README.md)
 - [Physical Betaflight F405 log and reports](reports/examples/betaflight_f405/README.md)
+- [Public Jetson Orin Nano image demonstration](reports/examples/jetson_orin_nano/README.md)
 - [Validation results](reports/validation_summary.json)

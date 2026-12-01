@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "base_github_commit": "5ad0317cb57cb429f22f4d7eb2c5e1546d3f1f56",
+  "python": "3.12.3",
+  "regression": {
+    "tests": 350,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 349
+  },
+  "regression_environment": "Existing Python 3.12 environment with requirements-dev, torch and optional PDF dependencies; real media fixtures enabled.",
+  "skip_reason": "Optional GoPro integration sample not provided (GPMF_SAMPLE).",
+  "fresh_virtual_environment": {
+    "path": "/tmp/drone_jetson_clean_venv",
+    "dependencies": [
+      "requirements.txt",
+      "requirements-pdf.txt"
+    ],
+    "pip_check": "passed with unrelated inherited ROS PYTHONPATH excluded",
+    "environment_file": "environment.txt",
+    "offline_demo": "passed",
+    "direct_existing_media_extractor": "passed",
+    "pdf_demo": "passed",
+    "network_refetch_from_empty_directory": "10/10 CRC and SHA-256 matches; final downloader executed against Zenodo",
+    "refetched_samples_analysis": "passed"
+  },
+  "original_workflow_preservation": {
+    "readme_bash_blocks": 17,
+    "all_original_bash_blocks_byte_identical": true,
+    "all_original_17_commands_reexecuted_this_session": false,
+    "existing_non_lfs_files_compared_except_readme": 480,
+    "existing_source_and_config_changes": [],
+    "readme_change": "One documentation link added; original commands and prose unchanged."
+  },
+  "existing_process_compatibility": {
+    "status": "complete",
+    "scope": "Unchanged process command with public PX4 log, single public PNG, portable assets and optional PDF; compatibility only, not evidence of a shared flight.",
+    "log_sha256": "e1feb8e2da68ed9676d60a597528b4359c141c3f6b5cb5ca4f3ffd65b61019da",
+    "log_integrity_reverified": true,
+    "main_custody": "verified",
+    "individual_media_custody": [
+      "verified"
+    ],
+    "artifact_hashes_verified": 19,
+    "pdf_generated": true,
+    "forecast_requested": false
+  },
+  "demo_artifact_hashes_verified": 15,
+  "portable_gallery_images_verified": 10,
+  "source_hashes_verified_before_and_after": 10,
+  "review": "PDF summary and gallery page visually inspected; all ten HTML image resources resolve.",
+  "git_diff_check": "passed",
+  "git_lfs_fsck": "passed",
+  "github_mutations": false,
+  "committed": false,
+  "pushed": false
+}
